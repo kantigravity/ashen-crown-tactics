@@ -1,12 +1,10 @@
-# Ashen Crown Tactics Software Dark Factory — CODEOWNERS
-/holdout/           @kantigravity
-/specs/laws/        @kantigravity
-/factory/policies/  @kantigravity
-/factory/hooks/     @kantigravity
-/.github/           @kantigravity
+# 3-Plane Dark Factory — Product Repository CODEOWNERS
+# Plane 1 (Control Plane): kantigravity/dark-factory-engine
+# Plane 3 (L3 Holdout Vault): kantigravity/ashen-crown-holdout
 
-/app/core/          @kantigravity
-/specs/app-spec.md  @kantigravity
-/specs/adr/         @kantigravity
-/factory/           @kantigravity
-/mcp-server/        @kantigravity
+# Risk Tier L2 (High-Risk Domain Core, NLSpec, Factory Wiring & CI — Human Stop Gate Required)
+/factory.yaml           @kantigravity
+/.github/               @kantigravity
+/app/core/              @kantigravity
+/specs/app-spec.md      @kantigravity
+/specs/ubiquitous-language.md @kantigravity
