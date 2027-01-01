@@ -1,12 +1,19 @@
-apiVersion: openfactory.dev/v0.2-poc
-kind: SoftwareFactory
+apiVersion: darkfactory.dev/v0.4
+kind: ProductFactoryConfig
 metadata:
-  name: ashen-crown-tactics-dark-factory
-  owner: kantigravity
+  name: ashen-crown-tactics
+  owner: "@kantigravity"
   targetProduct: Ashen Crown Tactics
-  autonomyMode: governed-dark-factory
+  autonomyMode: governed-dark-factory-3plane
+
+# Plane 3 External L3 Holdout Vault (0 Holdout/Z3 files inside this Product Repo)
+vault:
+  repo: kantigravity/ashen-crown-holdout
+  ref: main
+  enforceExternal: true
 
 project:
+  domainProfile: game-simulation
   coreDir: app/core
   shellDir: app/shell
   testsDir: app/tests
@@ -14,10 +21,15 @@ project:
   formalScript: specs/laws/domain_laws.py
   pbtTarget: app/tests/test_core.py
   holdoutScript: holdout/scenarios.py
+  extraArtifactGates:
+    - name: blender_glb_gate
+      reportJsonPath: assets/reports/asset_validation_report.json
+    - name: concept_turnaround_gate
+      reportJsonPath: assets/reports/concept_consistency.json
   sealedFiles:
     - holdout/scenarios.py
     - specs/laws/domain_laws.py
-    - factory/policies/boundary-policy.json
+    - policies/boundary-policy.json
 
 exploration:
   laneDir: explore
@@ -25,9 +37,8 @@ exploration:
   mainForbiddenPrefixes:
     - "explore/"
 
-# Strictly human-only L2 Decision Brief questions tailored for Tactical RPG & Asset Pipeline
 reviewQuestions:
-  domainTitle: "人間のみが判断できる3つの問い（Ashen Crown Tactics のゲームバランス・オリジナルIP性・視覚品質を確認）"
+  domainTitle: "人間のみが判断できる3つの問い（Ashen Crown Tactics のゲームバランス・オリジナルIP性・視覚品質）"
   domainItems:
     - "**戦術バランスとプレイ感**: RT/CT コスト・高低差ボーナス・向き補正・Resolve/Resonance の数値バランスは、待機や位置取りを面白い選択にしているか？"
     - "**オリジナルIP・著作権安全性**: クラス名・アビリティ名・世界観・3Dシルエット・カラーパレットが既存作品（TO/FFT等）の模倣になっていないか？"
@@ -36,15 +47,9 @@ reviewQuestions:
 environmentAssumptions:
   - "戦闘コアは単一プロセス内 RLock によるセッション直列化と決定論的整数計算（floor 切り捨て）を前提とする"
   - "3D アセット生成は Blender 4.0.x ヘッドレス実行およびパーツ組み立て方式（Doc 2 §4-C）を前提とする"
-  - "外部テレメトリ・イベント通知は BattleTelemetryDigitalTwin（DTU）範囲内のみ検証済み"
+  - "外部テレメトリ・イベント通知は Plane 3 Vault の BattleTelemetryDigitalTwin（DTU）範囲内のみ検証済み"
 
 unverifiedScope:
   - "人間プレイヤーの主観的な『面白さ』『難易度カーブ』『手触り』は自動検証の射程外"
   - "3D モデルの美的品質・シルエットの格好良さ・既存IPとの視覚的類似性判断は人間確認ゲート（Doc 2 §1 の3か所）が必要"
   - "WebGL / ブラウザ実レンダリング性能・モバイル画面レイアウトは本 Python ハーネス単体では未検証"
-
-are:
-  maxWeeklyRevertRatePct: 5.0
-  demoteOnL0Incident: true
-  consecutiveBreachWeeksToDemote: 2
-  cleanWeeksToPromote: 4
