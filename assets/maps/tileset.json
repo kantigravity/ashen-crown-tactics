@@ -1,0 +1,57 @@
+[
+  {
+    "tile": "tile_flat_stone_1",
+    "terrain": "flat_stone",
+    "height": 1,
+    "height_m": 0.25,
+    "move_cost": 1,
+    "blocks_los": false,
+    "walkable": true,
+    "tri_count": 60,
+    "glb": "/home/antigravity/ashen-crown-tactics/assets/exports/tile_flat_stone_1.glb"
+  },
+  {
+    "tile": "tile_cliff_step_2",
+    "terrain": "cliff_step",
+    "height": 2,
+    "height_m": 0.5,
+    "move_cost": 2,
+    "blocks_los": true,
+    "walkable": true,
+    "tri_count": 48,
+    "glb": "/home/antigravity/ashen-crown-tactics/assets/exports/tile_cliff_step_2.glb"
+  },
+  {
+    "tile": "tile_stone_stairs_2",
+    "terrain": "stone_stairs",
+    "height": 2,
+    "height_m": 0.5,
+    "move_cost": 2,
+    "blocks_los": false,
+    "walkable": true,
+    "tri_count": 48,
+    "glb": "/home/antigravity/ashen-crown-tactics/assets/exports/tile_stone_stairs_2.glb"
+  },
+  {
+    "tile": "tile_shallow_water_0",
+    "terrain": "shallow_water",
+    "height": 0,
+    "height_m": 0.0,
+    "move_cost": 2,
+    "blocks_los": false,
+    "walkable": true,
+    "tri_count": 72,
+    "glb": "/home/antigravity/ashen-crown-tactics/assets/exports/tile_shallow_water_0.glb"
+  },
+  {
+    "tile": "tile_slate_roof_3",
+    "terrain": "slate_roof",
+    "height": 3,
+    "height_m": 0.75,
+    "move_cost": 1,
+    "blocks_los": true,
+    "walkable": true,
+    "tri_count": 72,
+    "glb": "/home/antigravity/ashen-crown-tactics/assets/exports/tile_slate_roof_3.glb"
+  }
+]

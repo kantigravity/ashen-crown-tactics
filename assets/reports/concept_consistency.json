@@ -1,0 +1,57 @@
+{
+  "image": "assets/concepts/accepted/chr_vanguard_01_turnaround.jpg",
+  "dimensions_px": [
+    1344,
+    756
+  ],
+  "background_rgb": [
+    222,
+    221,
+    220
+  ],
+  "views": {
+    "front": {
+      "bbox": [
+        50,
+        50,
+        446,
+        716
+      ],
+      "height_px": 666,
+      "width_px": 396,
+      "shoulder_width_px": 231,
+      "foot_baseline_y": 716,
+      "fg_samples": 32203
+    },
+    "side": {
+      "bbox": [
+        448,
+        50,
+        894,
+        718
+      ],
+      "height_px": 668,
+      "width_px": 446,
+      "shoulder_width_px": 151,
+      "foot_baseline_y": 718,
+      "fg_samples": 25986
+    },
+    "back": {
+      "bbox": [
+        896,
+        50,
+        1296,
+        718
+      ],
+      "height_px": 668,
+      "width_px": 400,
+      "shoulder_width_px": 230,
+      "foot_baseline_y": 718,
+      "fg_samples": 32479
+    }
+  },
+  "height_variance_pct": 0.3,
+  "baseline_drift_px": 2,
+  "passed": true,
+  "recommendation": "ACCEPT_FOR_3D"
+}

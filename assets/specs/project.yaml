@@ -1,0 +1,116 @@
+project:
+  name: ashen-crown-tactics-assets
+  style: "painterly low-poly, muted earth palette, readable silhouette"
+  tile_size_m: 1.0
+  height_step_m: 0.25
+  character_height_m: 1.7
+  height_tolerance_pct: 2.0
+  camera: "isometric 45deg yaw, 35.264deg pitch"
+  export: [glb]
+  texture_size: 1024
+  poly_budget_character: 8000
+  poly_budget_tile: 2000
+  forward_axis: "-Y"
+  up_axis: "+Z"
+  origin_character: "foot_sole_center"
+  origin_tile: "top_face_center"
+  faction_material_name: "mat_faction"
+  naming:
+    character: "^chr_[a-z0-9]+_[a-z0-9]+$"
+    tile: "^tile_[a-z0-9_]+_[0-9]+$"
+    prop: "^prop_[a-z0-9_]+$"
+  ip_policy: "100% original IP only; reproducing existing commercial characters, names, logos, or official art is strictly forbidden."
+
+characters:
+  - id: chr_vanguard_01
+    role: vanguard
+    variant: "01"
+    target_height_m: 1.70
+    weapon: "kite_shield_and_broadblade"
+    asymmetric_features:
+      - "kite_shield_left_arm"
+      - "broadblade_right_hand"
+      - "shoulder_cape_left_clasp"
+    palette:
+      skin: "#d8b498"
+      hair: "#3c2f27"
+      cloth: "#4f4a43"
+      metal: "#7d858c"
+      faction: "#8c2f39"
+  - id: chr_ranger_01
+    role: ranger
+    variant: "01"
+    target_height_m: 1.70
+    weapon: "recurve_longbow"
+    asymmetric_features:
+      - "quiver_right_hip"
+      - "longbow_left_hand"
+      - "hooded_scarf_left_tail"
+    palette:
+      skin: "#d5ae91"
+      hair: "#6e4e35"
+      cloth: "#4c5942"
+      metal: "#6f7368"
+      faction: "#8c2f39"
+  - id: chr_arcanist_01
+    role: arcanist
+    variant: "01"
+    target_height_m: 1.70
+    weapon: "runed_oak_staff"
+    asymmetric_features:
+      - "staff_right_hand"
+      - "satchel_left_hip"
+      - "pointed_cowl"
+    palette:
+      skin: "#dcc0aa"
+      hair: "#b8afa3"
+      cloth: "#394457"
+      metal: "#9c8754"
+      faction: "#8c2f39"
+  - id: chr_cleric_01
+    role: cleric
+    variant: "01"
+    target_height_m: 1.70
+    weapon: "censer_mace"
+    asymmetric_features:
+      - "mace_right_hand"
+      - "tome_left_hip"
+      - "mantle_trim"
+    palette:
+      skin: "#dcb89e"
+      hair: "#8c6d4f"
+      cloth: "#c4baa6"
+      metal: "#a69262"
+      faction: "#8c2f39"
+
+tiles:
+  - id: tile_flat_stone_1
+    terrain: flat_stone
+    height: 1
+    move_cost: 1
+    blocks_los: false
+    walkable: true
+  - id: tile_cliff_step_2
+    terrain: cliff_step
+    height: 2
+    move_cost: 2
+    blocks_los: true
+    walkable: true
+  - id: tile_stone_stairs_2
+    terrain: stone_stairs
+    height: 2
+    move_cost: 2
+    blocks_los: false
+    walkable: true
+  - id: tile_shallow_water_0
+    terrain: shallow_water
+    height: 0
+    move_cost: 2
+    blocks_los: false
+    walkable: true
+  - id: tile_slate_roof_3
+    terrain: slate_roof
+    height: 3
+    move_cost: 1
+    blocks_los: true
+    walkable: true

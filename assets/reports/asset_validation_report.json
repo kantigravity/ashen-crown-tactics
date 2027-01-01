@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "checked_count": 9,
+  "passed_count": 9,
+  "assets": [
+    {
+      "id": "chr_vanguard_01",
+      "kind": "character",
+      "passed": true,
+      "dimensions_m": [
+        0.8443,
+        0.5055,
+        1.7
+      ],
+      "min_z": 0.0,
+      "max_z": 1.7,
+      "tri_count": 1548,
+      "poly_budget": 8000,
+      "materials": [
+        "mat_cloth",
+        "mat_faction",
+        "mat_hair",
+        "mat_metal",
+        "mat_skin"
+      ],
+      "errors": []
+    },
+    {
+      "id": "chr_ranger_01",
+      "kind": "character",
+      "passed": true,
+      "dimensions_m": [
+        0.7468,
+        0.4643,
+        1.7
+      ],
+      "min_z": 0.0,
+      "max_z": 1.7,
+      "tri_count": 1632,
+      "poly_budget": 8000,
+      "materials": [
+        "mat_cloth",
+        "mat_faction",
+        "mat_hair",
+        "mat_metal",
+        "mat_skin"
+      ],
+      "errors": []
+    },
+    {
+      "id": "chr_arcanist_01",
+      "kind": "character",
+      "passed": true,
+      "dimensions_m": [
+        0.673,
+        0.5098,
+        1.7
+      ],
+      "min_z": 0.0,
+      "max_z": 1.7,
+      "tri_count": 1740,
+      "poly_budget": 8000,
+      "materials": [
+        "mat_cloth",
+        "mat_faction",
+        "mat_hair",
+        "mat_metal",
+        "mat_skin"
+      ],
+      "errors": []
+    },
+    {
+      "id": "chr_cleric_01",
+      "kind": "character",
+      "passed": true,
+      "dimensions_m": [
+        0.784,
+        0.5393,
+        1.7
+      ],
+      "min_z": 0.0,
+      "max_z": 1.7,
+      "tri_count": 1692,
+      "poly_budget": 8000,
+      "materials": [
+        "mat_cloth",
+        "mat_faction",
+        "mat_hair",
+        "mat_metal",
+        "mat_skin"
+      ],
+      "errors": []
+    },
+    {
+      "id": "tile_flat_stone_1",
+      "kind": "tile",
+      "passed": true,
+      "dimensions_m": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "min_z": -0.25,
+      "max_z": 0.0,
+      "tri_count": 60,
+      "poly_budget": 2000,
+      "materials": [
+        "mat_stone_side",
+        "mat_stone_top"
+      ],
+      "errors": []
+    },
+    {
+      "id": "tile_cliff_step_2",
+      "kind": "tile",
+      "passed": true,
+      "dimensions_m": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "min_z": -0.5,
+      "max_z": 0.0,
+      "tri_count": 48,
+      "poly_budget": 2000,
+      "materials": [
+        "mat_cliff_side",
+        "mat_grass_accent",
+        "mat_stone_top"
+      ],
+      "errors": []
+    },
+    {
+      "id": "tile_stone_stairs_2",
+      "kind": "tile",
+      "passed": true,
+      "dimensions_m": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "min_z": -0.5,
+      "max_z": 0.0,
+      "tri_count": 48,
+      "poly_budget": 2000,
+      "materials": [
+        "mat_stone_top"
+      ],
+      "errors": []
+    },
+    {
+      "id": "tile_shallow_water_0",
+      "kind": "tile",
+      "passed": true,
+      "dimensions_m": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "min_z": -0.25,
+      "max_z": 0.0,
+      "tri_count": 72,
+      "poly_budget": 2000,
+      "materials": [
+        "mat_stone_side",
+        "mat_stone_top",
+        "mat_water"
+      ],
+      "errors": []
+    },
+    {
+      "id": "tile_slate_roof_3",
+      "kind": "tile",
+      "passed": true,
+      "dimensions_m": [
+        1.0,
+        1.0,
+        0.75
+      ],
+      "min_z": -0.75,
+      "max_z": 0.0,
+      "tri_count": 72,
+      "poly_budget": 2000,
+      "materials": [
+        "mat_slate_roof",
+        "mat_stone_side",
+        "mat_timber"
+      ],
+      "errors": []
+    }
+  ],
+  "character_4dir_previews": [
+    "/home/antigravity/ashen-crown-tactics/assets/reports/chr_vanguard_01_front_iso_45.png",
+    "/home/antigravity/ashen-crown-tactics/assets/reports/chr_vanguard_01_right_iso_135.png",
+    "/home/antigravity/ashen-crown-tactics/assets/reports/chr_vanguard_01_back_iso_225.png",
+    "/home/antigravity/ashen-crown-tactics/assets/reports/chr_vanguard_01_left_iso_315.png"
+  ],
+  "map_iso_preview": "/home/antigravity/ashen-crown-tactics/assets/reports/map_battle_ridge_iso_preview.png"
+}

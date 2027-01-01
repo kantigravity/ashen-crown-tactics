@@ -5,7 +5,7 @@
 - **行動順経済（RT/CTハイブリッド）**: 各ユニットは `Speed` と `equip_weight` に応じて行動順を競う。移動＋行動で `100 + equip_weight * 2`、片方のみで `75 + equip_weight * 2`、待機（Wait）で `50 + equip_weight * 2` の回復コストを消費し、魔法詠唱は遅延解決キュー（`PendingSpell`）としてタイムラインに表示する。
 - **高低差・向き・射線**: タイル幅 `1.0m`・高さ段差 `0.25m` 刻みの整数高度マップを採用し、`Move` と `Jump` を分離する。攻撃方向（`FRONT` / `SIDE` / `BACK`）で命中率・ダメージ倍率・盾回避を変動させ、弓の放物線弾道（高所射程延長・障害物越え）とクロスボウ／槍の直射（中間ユニット・`blocks_los` タイルで遮蔽）を区別する。
 - **クラス・5枠ビルド・装備重量**: `Vanguard` / `Ranger` / `Arcanist` / `Cleric` / `Skirmisher` の5ジョブに対し、主コマンド・副コマンド・リアクション・サポート・ムーブの5枠アビリティと JP 習得、装備重量によるテンポ対耐久トレードオフを実装する。
-- **Resolve（Brave）／Resonance（Faith）・属性**: `Resolve (0..100)` がリアクション発動率と物理補正を支配（15未満で恐慌）、`Resonance (0..100)` が与魔法・被魔法双方を `(caster/100)*(target/100)` でスケーリングする。属性6種（Fire/Water/Wind/Earth/Light/Shadow）と装備属性一致ボーナスを持つ。
+- **Resolve／Resonance・属性**: `Resolve (0..100)` がリアクション発動率と物理補正を支配（15未満で恐慌）、`Resonance (0..100)` が与魔法・被魔法双方を `(caster/100)*(target/100)` でスケーリングする。属性6種（Fire/Water/Wind/Earth/Light/Shadow）と装備属性一致ボーナスを持つ。
 - **戦闘不能カウント・巻き戻し・分岐**: HP 0 で `KO_COUNTDOWN (3 -> 2 -> 1 -> LOST)` へ遷移し、0 到達前に蘇生可能。全行動は `idempotency_key` による冪等ディスパッチと不変スナップショット列（Chronicle Rewind）を備え、物語選択肢（Law / Neutral / Chaos 分岐）が自軍の Resolve と戦況に反映される。
 - **アセット自動生成契約（Doc 2）**: nanobanana 三面コンセプト生成→切り分け計測→Blender Python（パーツ組立方式）で `chr_{role}_{variant}.glb` と等角5種タイル（`flat_stone`, `cliff_step`, `stone_stairs`, `shallow_water`, `slate_roof`）を自動出力し、寸法±2%・原点・`-Y` 正面・ポリゴン予算・陣営色マテリアル分離を機械検証する。
 
