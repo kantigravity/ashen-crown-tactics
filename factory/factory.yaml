@@ -1,0 +1,50 @@
+apiVersion: openfactory.dev/v0.2-poc
+kind: SoftwareFactory
+metadata:
+  name: ashen-crown-tactics-dark-factory
+  owner: kantigravity
+  targetProduct: Ashen Crown Tactics
+  autonomyMode: governed-dark-factory
+
+project:
+  coreDir: app/core
+  shellDir: app/shell
+  testsDir: app/tests
+  specPath: specs/app-spec.md
+  formalScript: specs/laws/domain_laws.py
+  pbtTarget: app/tests/test_core.py
+  holdoutScript: holdout/scenarios.py
+  sealedFiles:
+    - holdout/scenarios.py
+    - specs/laws/domain_laws.py
+    - factory/policies/boundary-policy.json
+
+exploration:
+  laneDir: explore
+  defaultTtlDays: 14
+  mainForbiddenPrefixes:
+    - "explore/"
+
+# Strictly human-only L2 Decision Brief questions tailored for Tactical RPG & Asset Pipeline
+reviewQuestions:
+  domainTitle: "人間のみが判断できる3つの問い（Ashen Crown Tactics のゲームバランス・オリジナルIP性・視覚品質を確認）"
+  domainItems:
+    - "**戦術バランスとプレイ感**: RT/CT コスト・高低差ボーナス・向き補正・Resolve/Resonance の数値バランスは、待機や位置取りを面白い選択にしているか？"
+    - "**オリジナルIP・著作権安全性**: クラス名・アビリティ名・世界観・3Dシルエット・カラーパレットが既存作品（TO/FFT等）の模倣になっていないか？"
+    - "**3Dアセット視覚ゲート（Doc 2）**: nanobanana 三面図と Blender 4方向等角レンダリングにおいて、小サイズでも職種シルエットが判別でき破綻がないか？"
+
+environmentAssumptions:
+  - "戦闘コアは単一プロセス内 RLock によるセッション直列化と決定論的整数計算（floor 切り捨て）を前提とする"
+  - "3D アセット生成は Blender 4.0.x ヘッドレス実行およびパーツ組み立て方式（Doc 2 §4-C）を前提とする"
+  - "外部テレメトリ・イベント通知は BattleTelemetryDigitalTwin（DTU）範囲内のみ検証済み"
+
+unverifiedScope:
+  - "人間プレイヤーの主観的な『面白さ』『難易度カーブ』『手触り』は自動検証の射程外"
+  - "3D モデルの美的品質・シルエットの格好良さ・既存IPとの視覚的類似性判断は人間確認ゲート（Doc 2 §1 の3か所）が必要"
+  - "WebGL / ブラウザ実レンダリング性能・モバイル画面レイアウトは本 Python ハーネス単体では未検証"
+
+are:
+  maxWeeklyRevertRatePct: 5.0
+  demoteOnL0Incident: true
+  consecutiveBreachWeeksToDemote: 2
+  cleanWeeksToPromote: 4

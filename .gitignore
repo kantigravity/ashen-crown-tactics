@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.db
+node_modules/
+dist/
+target/
+.factory-runs/
+

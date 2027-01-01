@@ -1,0 +1,12 @@
+# Ashen Crown Tactics Software Dark Factory — CODEOWNERS
+/holdout/           @kantigravity
+/specs/laws/        @kantigravity
+/factory/policies/  @kantigravity
+/factory/hooks/     @kantigravity
+/.github/           @kantigravity
+
+/app/core/          @kantigravity
+/specs/app-spec.md  @kantigravity
+/specs/adr/         @kantigravity
+/factory/           @kantigravity
+/mcp-server/        @kantigravity
