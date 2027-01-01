@@ -7,6 +7,7 @@ metadata:
   autonomyMode: governed-dark-factory
 
 project:
+  domainProfile: game-simulation
   coreDir: app/core
   shellDir: app/shell
   testsDir: app/tests
@@ -14,6 +15,11 @@ project:
   formalScript: specs/laws/domain_laws.py
   pbtTarget: app/tests/test_core.py
   holdoutScript: holdout/scenarios.py
+  extraArtifactGates:
+    - name: blender_glb_gate
+      reportJsonPath: assets/reports/asset_validation_report.json
+    - name: concept_turnaround_gate
+      reportJsonPath: assets/reports/concept_consistency.json
   sealedFiles:
     - holdout/scenarios.py
     - specs/laws/domain_laws.py
